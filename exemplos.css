@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 1rem;
+  font-family: sans-serif;
+}
+
+.faixa {
+  display: flex;
+  width: 600px;
+  margin-bottom: 1rem;
+  border: 1px solid #999999;
+}
+
+.alta {
+  height: 100px;
+}
+
+.item {
+  padding: 0.5rem;
+  border: 1px solid #666666;
+  background-color: #dddddd;
+}
+
+.peso-1 {
+  flex-grow: 1;
+  flex-basis: 0;
+}
+
+.peso-2 {
+  flex-grow: 2;
+  flex-basis: 0;
+}
+
+.peso-3 {
+  flex-grow: 3;
+  flex-basis: 0;
+}
+
+.largo {
+  width: 400px;
+}
+
+.sem-encolher {
+  flex-shrink: 0;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.flex-auto {
+  flex: auto;
+}
+
+.primeiro {
+  order: -1;
+}
+
+.no-fim {
+  align-self: flex-end;
+}

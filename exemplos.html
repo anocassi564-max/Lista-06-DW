@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exemplos de flexbox</title>
+  <link rel="stylesheet" href="exemplos.css">
+</head>
+<body>
+  <h1>Exemplos de flexbox</h1>
+
+  <h2>flex-grow com pesos 2, 3 e 1</h2>
+  <div class="faixa">
+    <div class="item peso-2">200px</div>
+    <div class="item peso-3">300px</div>
+    <div class="item peso-1">100px</div>
+  </div>
+
+  <h2>flex-shrink: dois itens de 400px em 600px</h2>
+  <div class="faixa">
+    <div class="item largo">300px</div>
+    <div class="item largo">300px</div>
+  </div>
+
+  <h2>flex-shrink: 0 no primeiro item</h2>
+  <div class="faixa">
+    <div class="item largo sem-encolher">400px</div>
+    <div class="item largo">200px</div>
+  </div>
+
+  <h2>flex: 1 e flex: auto</h2>
+  <div class="faixa">
+    <div class="item flex-1">flex: 1</div>
+    <div class="item flex-1">flex: 1 (mesmo tamanho)</div>
+  </div>
+  <div class="faixa">
+    <div class="item flex-auto">flex: auto</div>
+    <div class="item flex-auto">flex: auto com conteúdo bem maior</div>
+  </div>
+
+  <h2>order: tela C, A, B</h2>
+  <div class="faixa">
+    <span class="item">A</span>
+    <span class="item">B</span>
+    <span class="item primeiro">C</span>
+  </div>
+
+  <h2>align-self: flex-end no segundo item</h2>
+  <div class="faixa alta">
+    <div class="item">esticado</div>
+    <div class="item no-fim">no fim</div>
+    <div class="item">esticado</div>
+  </div>
+</body>
+</html>
